@@ -1,0 +1,8 @@
+station_id,station_name,city,zone_type,latitude,longitude,sensor_model,installation_year
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,-6.1950,106.8230,AeroSense-Pro-V3,2023
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,-6.1975,106.9125,AeroSense-Ind-V2,2022
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,-6.2940,107.1520,AeroSense-Ind-V2,2023
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,-6.8850,107.6135,EnviroNode-Lite,2024
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,-7.2620,112.7380,AeroSense-Pro-V3,2023
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,-6.3015,106.6525,EnviroNode-Lite,2024
+

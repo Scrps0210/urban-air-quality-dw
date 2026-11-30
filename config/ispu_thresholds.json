@@ -1,0 +1,85 @@
+{
+  "regulation": "Permen LHK RI No. P.14/MENLHK/SETJEN/KUM.1/7/2020 (Adapted for Hourly Telemetry)",
+  "categories": [
+    {
+      "category_code": "BAIK",
+      "category_name_id": "Baik",
+      "ispu_min": 0,
+      "ispu_max": 50,
+      "health_advisory": "Tingkat mutu udara sangat baik dan tidak memberikan efek negatif terhadap manusia, hewan, dan tumbuhan."
+    },
+    {
+      "category_code": "SEDANG",
+      "category_name_id": "Sedang",
+      "ispu_min": 51,
+      "ispu_max": 100,
+      "health_advisory": "Tingkat mutu udara masih dapat diterima pada kesehatan manusia, hewan, dan tumbuhan."
+    },
+    {
+      "category_code": "TIDAK_SEHAT",
+      "category_name_id": "Tidak Sehat",
+      "ispu_min": 101,
+      "ispu_max": 200,
+      "health_advisory": "Tingkat mutu udara yang bersifat merugikan pada manusia, hewan, dan tumbuhan. Kelompok rentan disarankan mengurangi aktivitas luar ruang."
+    },
+    {
+      "category_code": "SANGAT_TIDAK_SEHAT",
+      "category_name_id": "Sangat Tidak Sehat",
+      "ispu_min": 201,
+      "ispu_max": 300,
+      "health_advisory": "Tingkat mutu udara yang dapat meningkatkan risiko kesehatan pada sejumlah segmen masyarakat yang terpapar."
+    },
+    {
+      "category_code": "BERBAHAYA",
+      "category_name_id": "Berbahaya",
+      "ispu_min": 301,
+      "ispu_max": 9999,
+      "health_advisory": "Tingkat mutu udara berbahaya yang dapat merugikan kesehatan serius dan memerlukan penanganan darurat."
+    }
+  ],
+  "breakpoints": {
+    "pm2_5": [
+      [0.0, 15.5, 0, 50],
+      [15.6, 55.4, 51, 100],
+      [55.5, 150.4, 101, 200],
+      [150.5, 250.4, 201, 300],
+      [250.5, 500.0, 301, 500]
+    ],
+    "pm10": [
+      [0.0, 50.0, 0, 50],
+      [50.1, 150.0, 51, 100],
+      [150.1, 350.0, 101, 200],
+      [350.1, 420.0, 201, 300],
+      [420.1, 600.0, 301, 500]
+    ],
+    "so2": [
+      [0.0, 52.0, 0, 50],
+      [52.1, 180.0, 51, 100],
+      [180.1, 400.0, 101, 200],
+      [400.1, 800.0, 201, 300],
+      [800.1, 1200.0, 301, 500]
+    ],
+    "co": [
+      [0.0, 4000.0, 0, 50],
+      [4000.1, 8000.0, 51, 100],
+      [8000.1, 15000.0, 101, 200],
+      [15000.1, 30000.0, 201, 300],
+      [30000.1, 45000.0, 301, 500]
+    ],
+    "o3": [
+      [0.0, 120.0, 0, 50],
+      [120.1, 235.0, 51, 100],
+      [235.1, 400.0, 101, 200],
+      [400.1, 800.0, 201, 300],
+      [800.1, 1000.0, 301, 500]
+    ],
+    "no2": [
+      [0.0, 80.0, 0, 50],
+      [80.1, 200.0, 51, 100],
+      [200.1, 1130.0, 101, 200],
+      [1130.1, 2260.0, 201, 300],
+      [2260.1, 3000.0, 301, 500]
+    ]
+  }
+}
+

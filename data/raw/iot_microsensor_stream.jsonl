@@ -1,0 +1,7 @@
+{"station_id": "STN-JKT-01", "timestamp_local": "2026-11-29T08:00", "pm2_5_ugm3": 62.4, "pm10_ugm3": 98.5, "co_ugm3": 1450.0, "no2_ugm3": 74.2, "so2_ugm3": 24.1, "o3_ugm3": 48.0, "temperature_c": 29.5, "humidity_pct": 74.0, "wind_speed_kmh": 4.2}
+{"station_id": "STN-JKT-02", "timestamp_local": "2026-11-29T10:00", "pm2_5_ugm3": 71.8, "pm10_ugm3": 115.2, "co_ugm3": 1820.0, "no2_ugm3": 88.5, "so2_ugm3": 36.4, "o3_ugm3": 55.3, "temperature_c": 31.2, "humidity_pct": 68.0, "wind_speed_kmh": 3.8}
+{"station_id": "STN-BKS-01", "timestamp_local": "2026-11-29T13:00", "pm2_5_ugm3": 68.1, "pm10_ugm3": 109.0, "co_ugm3": 1610.0, "no2_ugm3": 79.0, "so2_ugm3": 41.2, "o3_ugm3": 82.4, "temperature_c": 32.8, "humidity_pct": 61.0, "wind_speed_kmh": 6.5}
+{"station_id": "STN-BDG-01", "timestamp_local": "2026-11-29T07:00", "pm2_5_ugm3": 18.2, "pm10_ugm3": 32.0, "co_ugm3": 420.0, "no2_ugm3": 21.4, "so2_ugm3": 8.5, "o3_ugm3": 34.1, "temperature_c": 21.6, "humidity_pct": 83.0, "wind_speed_kmh": 9.4}
+{"station_id": "STN-SBY-01", "timestamp_local": "2026-11-29T17:00", "pm2_5_ugm3": 49.5, "pm10_ugm3": 84.3, "co_ugm3": 1190.0, "no2_ugm3": 63.8, "so2_ugm3": 22.0, "o3_ugm3": 61.7, "temperature_c": 30.4, "humidity_pct": 71.0, "wind_speed_kmh": 11.2}
+{"station_id": "STN-TGS-01", "timestamp_local": "2026-11-29T20:00", "pm2_5_ugm3": 38.7, "pm10_ugm3": 64.1, "co_ugm3": 890.0, "no2_ugm3": 45.2, "so2_ugm3": 15.8, "o3_ugm3": 42.0, "temperature_c": 27.1, "humidity_pct": 79.0, "wind_speed_kmh": 5.1}
+
