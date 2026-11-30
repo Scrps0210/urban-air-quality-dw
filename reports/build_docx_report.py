@@ -191,6 +191,22 @@ def build_report() -> None:
         "mengunggah artefak hasil eksekusi."
     )
 
+    colab_shots = [
+        ("colab_1_setup_pytest.png", "Gambar 3. Eksekusi Google Colab: Clone Repositori & Pengujian Unit/Integrasi (pytest)"),
+        ("colab_2_extract_transform.png", "Gambar 4. Eksekusi Google Colab: Modul Extract (src/extract.py) & Transform (src/transform.py)"),
+        ("colab_3_load.png", "Gambar 5. Eksekusi Google Colab: Modul Load (src/load.py) ke SQLite Data Warehouse"),
+        ("colab_4_analytics.png", "Gambar 6. Eksekusi Google Colab: Modul Analytics (src/analytics.py)"),
+        ("colab_5_run_pipeline.png", "Gambar 7. Eksekusi Google Colab: Pipeline End-to-End (python -m src.run_pipeline)"),
+    ]
+    for fname, caption in colab_shots:
+        img_path = CHARTS_DIR / fname
+        if img_path.exists():
+            p_c = doc.add_paragraph()
+            p_c.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            p_c.add_run().add_picture(str(img_path), width=Inches(6.0))
+            cap_c = doc.add_paragraph(caption)
+            cap_c.alignment = WD_ALIGN_PARAGRAPH.CENTER
+
     # BAB 5
     add_heading_styled(doc, "5. Hasil Eksekusi Pipeline dan Analisis Kualitas Udara", level=1)
     doc.add_paragraph(
@@ -229,7 +245,7 @@ def build_report() -> None:
         p_img1 = doc.add_paragraph()
         p_img1.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p_img1.add_run().add_picture(str(chart1), width=Inches(5.8))
-        cap1 = doc.add_paragraph("Gambar 3. Perbandingan Skor ISPU Rata-rata dan Maksimum per Zona Stasiun")
+        cap1 = doc.add_paragraph("Gambar 8. Perbandingan Skor ISPU Rata-rata dan Maksimum per Zona Stasiun")
         cap1.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
     chart2 = CHARTS_DIR / "diurnal_air_quality_trend.png"
@@ -237,7 +253,7 @@ def build_report() -> None:
         p_img2 = doc.add_paragraph()
         p_img2.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p_img2.add_run().add_picture(str(chart2), width=Inches(5.8))
-        cap2 = doc.add_paragraph("Gambar 4. Pola Diurnal (Per Jam) Kualitas Udara Perkotaan (ISPU & PM2.5)")
+        cap2 = doc.add_paragraph("Gambar 9. Pola Diurnal (Per Jam) Kualitas Udara Perkotaan (ISPU & PM2.5)")
         cap2.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
     # BAB 6
