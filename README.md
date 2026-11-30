@@ -18,6 +18,55 @@ Proyek ini mengimplementasikan arsitektur **Data Warehouse (Star Schema)** untuk
 - **Fakta**: `fact_air_quality_hourly`, `fact_daily_zone_summary`
 - **Audit**: `etl_audit_log`
 
+```mermaid
+erDiagram
+    dim_station ||--o{ fact_air_quality_hourly : "station_key"
+    dim_time ||--o{ fact_air_quality_hourly : "time_key"
+    dim_pollutant_standard ||--o{ fact_air_quality_hourly : "standard_key"
+    dim_weather_condition ||--o{ fact_air_quality_hourly : "weather_key"
+
+    dim_station {
+        int station_key PK
+        string station_id
+        string station_name
+        string city
+        string zone_type
+    }
+    dim_time {
+        int time_key PK
+        string full_timestamp
+        string date_iso
+        int hour
+        string time_of_day_band
+    }
+    dim_pollutant_standard {
+        int standard_key PK
+        string category_code
+        string category_name_id
+        int ispu_min
+        int ispu_max
+    }
+    dim_weather_condition {
+        int weather_key PK
+        string temp_band
+        string humidity_band
+        string wind_band
+        string dispersion_potential
+    }
+    fact_air_quality_hourly {
+        int measurement_id PK
+        int station_key FK
+        int time_key FK
+        int standard_key FK
+        int weather_key FK
+        float pm2_5_ugm3
+        float pm10_ugm3
+        float ispu_score
+        string dominant_pollutant
+        int is_anomaly_alert
+    }
+```
+
 ## 4. Menjalankan Secara Lokal
 ```bash
 pip install -r requirements.txt

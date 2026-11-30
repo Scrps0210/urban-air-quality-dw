@@ -151,6 +151,14 @@ def build_report() -> None:
         ],
     )
 
+    star_img = CHARTS_DIR / "star_schema_diagram.png"
+    if star_img.exists():
+        p_star = doc.add_paragraph()
+        p_star.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p_star.add_run().add_picture(str(star_img), width=Inches(6.2))
+        cap_star = doc.add_paragraph("Gambar 1. Diagram Star Schema Data Warehouse Pemantauan Kualitas Udara Perkotaan")
+        cap_star.alignment = WD_ALIGN_PARAGRAPH.CENTER
+
     # BAB 4
     add_heading_styled(doc, "4. Implementasi Skrip Python ETL dan Otomatisasi GitHub Actions", level=1)
     doc.add_paragraph(
@@ -211,7 +219,7 @@ def build_report() -> None:
         p_img1 = doc.add_paragraph()
         p_img1.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p_img1.add_run().add_picture(str(chart1), width=Inches(5.8))
-        cap1 = doc.add_paragraph("Gambar 1. Perbandingan Skor ISPU Rata-rata dan Maksimum per Zona Stasiun")
+        cap1 = doc.add_paragraph("Gambar 2. Perbandingan Skor ISPU Rata-rata dan Maksimum per Zona Stasiun")
         cap1.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
     chart2 = CHARTS_DIR / "diurnal_air_quality_trend.png"
@@ -219,7 +227,7 @@ def build_report() -> None:
         p_img2 = doc.add_paragraph()
         p_img2.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p_img2.add_run().add_picture(str(chart2), width=Inches(5.8))
-        cap2 = doc.add_paragraph("Gambar 2. Pola Diurnal (Per Jam) Kualitas Udara Perkotaan (ISPU & PM2.5)")
+        cap2 = doc.add_paragraph("Gambar 3. Pola Diurnal (Per Jam) Kualitas Udara Perkotaan (ISPU & PM2.5)")
         cap2.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
     # BAB 6
@@ -244,3 +252,4 @@ def build_report() -> None:
 
 if __name__ == "__main__":
     build_report()
+
