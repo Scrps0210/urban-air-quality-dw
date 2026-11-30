@@ -72,6 +72,8 @@ def build_report() -> None:
         doc,
         ["Atribut Akademik", "Keterangan"],
         [
+            ["Nama Mahasiswa", "Ilham Jamaludin"],
+            ["NIM", "2401010003"],
             ["Perguruan Tinggi", "Politeknik Mardira Indonesia"],
             ["Mata Kuliah", "Penambangan dan Pengolahan Data"],
             ["Semester", "V (Lima)"],
@@ -159,6 +161,14 @@ def build_report() -> None:
         cap_star = doc.add_paragraph("Gambar 1. Diagram Star Schema Data Warehouse Pemantauan Kualitas Udara Perkotaan")
         cap_star.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
+    sqlite_img = CHARTS_DIR / "sqlite_execution.jpg"
+    if sqlite_img.exists():
+        p_sql = doc.add_paragraph()
+        p_sql.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p_sql.add_run().add_picture(str(sqlite_img), width=Inches(6.0))
+        cap_sql = doc.add_paragraph("Gambar 2. Bukti Eksekusi DDL Star Schema Data Warehouse pada SQLite Online")
+        cap_sql.alignment = WD_ALIGN_PARAGRAPH.CENTER
+
     # BAB 4
     add_heading_styled(doc, "4. Implementasi Skrip Python ETL dan Otomatisasi GitHub Actions", level=1)
     doc.add_paragraph(
@@ -219,7 +229,7 @@ def build_report() -> None:
         p_img1 = doc.add_paragraph()
         p_img1.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p_img1.add_run().add_picture(str(chart1), width=Inches(5.8))
-        cap1 = doc.add_paragraph("Gambar 2. Perbandingan Skor ISPU Rata-rata dan Maksimum per Zona Stasiun")
+        cap1 = doc.add_paragraph("Gambar 3. Perbandingan Skor ISPU Rata-rata dan Maksimum per Zona Stasiun")
         cap1.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
     chart2 = CHARTS_DIR / "diurnal_air_quality_trend.png"
@@ -227,7 +237,7 @@ def build_report() -> None:
         p_img2 = doc.add_paragraph()
         p_img2.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p_img2.add_run().add_picture(str(chart2), width=Inches(5.8))
-        cap2 = doc.add_paragraph("Gambar 3. Pola Diurnal (Per Jam) Kualitas Udara Perkotaan (ISPU & PM2.5)")
+        cap2 = doc.add_paragraph("Gambar 4. Pola Diurnal (Per Jam) Kualitas Udara Perkotaan (ISPU & PM2.5)")
         cap2.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
     # BAB 6
