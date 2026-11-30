@@ -161,7 +161,7 @@ def build_report() -> None:
         cap_star = doc.add_paragraph("Gambar 1. Diagram Star Schema Data Warehouse Pemantauan Kualitas Udara Perkotaan")
         cap_star.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
-    sqlite_img = CHARTS_DIR / "sqlite_execution.jpg"
+    sqlite_img = CHARTS_DIR / "sqlite_execution.png"
     if sqlite_img.exists():
         p_sql = doc.add_paragraph()
         p_sql.alignment = WD_ALIGN_PARAGRAPH.CENTER
