@@ -1,85 +1,91 @@
 summary_id,date_iso,city,zone_type,avg_ispu,max_ispu,avg_pm25,avg_pm10,unhealthy_hours_count,dominant_pollutant
-1020,2026-12-08,Tangerang Selatan,Residential,132.2,227.26,86.58,86.88,17,PM2_5
-1015,2026-12-08,Bandung,Green Belt,125.2,203.68,80.3,80.55,14,PM2_5
-1016,2026-12-08,Bekasi,Industrial,119.11,235.98,74.81,75.39,12,PM2_5
-1019,2026-12-08,Surabaya,Commercial,86.55,177.15,46.95,47.94,8,PM2_5
-1018,2026-12-08,Jakarta Timur,Industrial,82.89,145.13,42.08,42.89,6,PM2_5
-1017,2026-12-08,Jakarta Pusat,Traffic Corridor,82.89,145.13,42.08,42.89,6,PM2_5
-1014,2026-12-07,Tangerang Selatan,Residential,155.31,212.5,107.77,108.47,19,PM2_5
-1010,2026-12-07,Bekasi,Industrial,148.81,227.26,102.18,103.46,16,PM2_5
-1009,2026-12-07,Bandung,Green Belt,135.72,194.68,89.18,90.35,18,PM2_5
-1012,2026-12-07,Jakarta Timur,Industrial,104.41,135.84,59.02,60.34,14,PM2_5
-1011,2026-12-07,Jakarta Pusat,Traffic Corridor,103.85,135.84,59.02,60.34,13,PM2_5
-1013,2026-12-07,Surabaya,Commercial,75.45,181.54,39.31,39.86,5,PM2_5
-1008,2026-12-06,Tangerang Selatan,Residential,125.34,192.28,78.85,79.69,15,PM2_5
-1004,2026-12-06,Bekasi,Industrial,121.21,204.17,76.92,78.83,14,PM2_5
-1003,2026-12-06,Bandung,Green Belt,114.09,173.82,68.08,69.17,14,PM2_5
-1006,2026-12-06,Jakarta Timur,Industrial,99.01,146.07,55.65,57.19,11,PM2_5
-1005,2026-12-06,Jakarta Pusat,Traffic Corridor,99.01,146.07,55.65,57.19,11,PM2_5
-1007,2026-12-06,Surabaya,Commercial,88.22,183.0,49.59,51.5,8,PM2_5
-1002,2026-12-05,Tangerang Selatan,Residential,131.38,171.83,80.21,80.42,21,PM2_5
-1000,2026-12-05,Jakarta Timur,Industrial,129.6,161.58,76.43,76.96,21,PM2_5
-999,2026-12-05,Jakarta Pusat,Traffic Corridor,129.6,161.58,76.43,76.96,21,PM2_5
-998,2026-12-05,Bekasi,Industrial,112.89,157.23,67.9,68.38,14,PM2_5
-997,2026-12-05,Bandung,Green Belt,112.89,150.66,68.39,68.9,13,PM2_5
-1001,2026-12-05,Surabaya,Commercial,106.19,164.32,60.09,61.87,12,PM2_5
-991,2026-12-04,Bandung,Green Belt,150.82,221.71,101.37,103.1,21,PM2_5
-992,2026-12-04,Bekasi,Industrial,150.41,275.62,103.45,105.31,18,PM2_5
-996,2026-12-04,Tangerang Selatan,Residential,146.37,196.14,98.99,99.75,24,PM2_5
-994,2026-12-04,Jakarta Timur,Industrial,132.44,175.69,85.64,86.49,24,PM2_5
-993,2026-12-04,Jakarta Pusat,Traffic Corridor,132.44,175.69,85.64,86.49,24,PM2_5
-995,2026-12-04,Surabaya,Commercial,92.97,159.94,49.27,52.14,5,PM2_5
-990,2026-12-03,Tangerang Selatan,Residential,117.8,172.77,72.27,72.77,14,PM2_5
-986,2026-12-03,Bekasi,Industrial,117.72,199.48,67.16,67.63,14,PM2_5
-989,2026-12-03,Surabaya,Commercial,116.99,232.32,70.66,71.87,8,PM2_5
-985,2026-12-03,Bandung,Green Belt,107.55,219.33,58.16,58.36,9,PM2_5
-988,2026-12-03,Jakarta Timur,Industrial,101.09,153.16,58.45,58.85,12,PM2_5
-987,2026-12-03,Jakarta Pusat,Traffic Corridor,101.09,153.16,58.45,58.85,12,PM2_5
-983,2026-12-02,Surabaya,Commercial,129.3,280.28,80.94,81.55,21,PM2_5
-979,2026-12-02,Bandung,Green Belt,110.48,171.83,64.33,64.56,14,PM2_5
-984,2026-12-02,Tangerang Selatan,Residential,108.12,154.31,63.95,64.29,14,PM2_5
-980,2026-12-02,Bekasi,Industrial,101.41,164.32,56.3,56.95,13,PM2_5
-982,2026-12-02,Jakarta Timur,Industrial,83.69,135.84,42.58,43.16,7,PM2_5
-981,2026-12-02,Jakarta Pusat,Traffic Corridor,83.69,135.84,42.58,43.16,7,PM2_5
-973,2026-12-01,Bandung,Green Belt,102.63,149.93,57.15,57.43,10,PM2_5
-978,2026-12-01,Tangerang Selatan,Residential,101.58,159.0,57.2,57.55,12,PM2_5
-977,2026-12-01,Surabaya,Commercial,99.81,212.0,55.52,56.32,10,PM2_5
-974,2026-12-01,Bekasi,Industrial,95.94,183.93,53.18,53.74,9,PM2_5
-975,2026-12-01,Jakarta Pusat,Traffic Corridor,77.37,120.61,37.42,38.33,4,PM2_5
-976,2026-12-01,Jakarta Timur,Industrial,77.34,120.61,37.42,38.33,4,PM2_5
-972,2026-11-30,Tangerang Selatan,Residential,125.36,206.95,79.7,79.92,17,PM2_5
-968,2026-11-30,Bekasi,Industrial,114.1,215.17,70.23,71.65,13,PM2_5
-967,2026-11-30,Bandung,Green Belt,113.01,173.82,67.62,67.9,14,PM2_5
-970,2026-11-30,Jakarta Timur,Industrial,84.04,129.79,42.91,43.72,7,PM2_5
-969,2026-11-30,Jakarta Pusat,Traffic Corridor,84.04,129.79,42.91,43.72,7,PM2_5
-971,2026-11-30,Surabaya,Commercial,67.3,98.52,28.95,29.99,0,PM2_5
-966,2026-11-29,Tangerang Selatan,Residential,96.11,157.02,53.42,54.6,9,PM2_5
-962,2026-11-29,Bekasi,Industrial,96.11,198.54,53.3,55.48,10,PM2_5
-961,2026-11-29,Bandung,Green Belt,94.19,165.05,51.66,52.64,11,PM2_5
-964,2026-11-29,Jakarta Timur,Industrial,79.85,118.0,39.07,40.92,4,PM2_5
-963,2026-11-29,Jakarta Pusat,Traffic Corridor,79.46,114.98,38.7,40.26,4,PM2_5
-965,2026-11-29,Surabaya,Commercial,71.45,123.01,32.9,35.47,4,PM2_5
-960,2026-11-28,Tangerang Selatan,Residential,134.08,175.69,87.48,88.26,20,PM2_5
-956,2026-11-28,Bekasi,Industrial,124.58,193.22,78.85,80.02,17,PM2_5
-955,2026-11-28,Bandung,Green Belt,116.21,169.85,70.92,71.43,15,PM2_5
-958,2026-11-28,Jakarta Timur,Industrial,95.8,124.26,52.23,52.89,10,PM2_5
-957,2026-11-28,Jakarta Pusat,Traffic Corridor,95.8,124.26,52.23,52.89,10,PM2_5
-959,2026-11-28,Surabaya,Commercial,63.56,87.07,26.18,27.2,0,PM2_5
-954,2026-11-27,Tangerang Selatan,Residential,140.36,222.11,93.9,94.46,18,PM2_5
-950,2026-11-27,Bekasi,Industrial,140.09,270.17,94.67,96.31,15,PM2_5
-952,2026-11-27,Jakarta Timur,Industrial,114.07,154.83,69.51,70.38,15,PM2_5
-951,2026-11-27,Jakarta Pusat,Traffic Corridor,114.07,154.83,69.51,70.38,15,PM2_5
-949,2026-11-27,Bandung,Green Belt,103.69,161.92,59.78,60.2,12,PM2_5
-953,2026-11-27,Surabaya,Commercial,101.96,211.5,60.21,61.81,8,PM2_5
-944,2026-11-26,Bekasi,Industrial,137.06,246.09,91.51,92.33,15,PM2_5
-948,2026-11-26,Tangerang Selatan,Residential,127.25,180.6,81.02,81.67,19,PM2_5
-946,2026-11-26,Jakarta Timur,Industrial,115.83,172.77,71.12,71.49,15,PM2_5
-945,2026-11-26,Jakarta Pusat,Traffic Corridor,115.83,172.77,71.12,71.49,15,PM2_5
-947,2026-11-26,Surabaya,Commercial,102.18,169.85,59.58,60.07,12,PM2_5
-943,2026-11-26,Bandung,Green Belt,95.91,141.48,50.11,50.46,10,PM2_5
-938,2026-11-25,Bekasi,Industrial,151.51,241.04,101.92,103.24,20,PM2_5
-942,2026-11-25,Tangerang Selatan,Residential,123.72,185.4,77.93,78.67,18,PM2_5
-937,2026-11-25,Bandung,Green Belt,120.66,168.39,70.94,71.27,18,PM2_5
-940,2026-11-25,Jakarta Timur,Industrial,119.79,159.0,73.94,74.48,17,PM2_5
-939,2026-11-25,Jakarta Pusat,Traffic Corridor,119.79,159.0,73.94,74.48,17,PM2_5
-941,2026-11-25,Surabaya,Commercial,108.48,149.93,63.09,63.73,13,PM2_5
+1110,2026-12-09,Tangerang Selatan,Residential,133.47,205.56,87.4,87.6,17,PM2_5
+1105,2026-12-09,Bandung,Green Belt,116.31,191.24,69.77,69.92,14,PM2_5
+1109,2026-12-09,Surabaya,Commercial,111.62,202.78,66.47,67.47,10,PM2_5
+1106,2026-12-09,Bekasi,Industrial,103.86,178.61,60.56,61.12,11,PM2_5
+1108,2026-12-09,Jakarta Timur,Industrial,95.41,133.23,52.81,53.55,11,PM2_5
+1107,2026-12-09,Jakarta Pusat,Traffic Corridor,95.41,133.23,52.81,53.55,11,PM2_5
+1099,2026-12-08,Bandung,Green Belt,128.23,199.06,82.08,82.28,15,PM2_5
+1104,2026-12-08,Tangerang Selatan,Residential,126.43,197.6,81.02,81.24,16,PM2_5
+1100,2026-12-08,Bekasi,Industrial,116.33,216.16,72.08,72.92,12,PM2_5
+1103,2026-12-08,Surabaya,Commercial,88.59,177.15,49.49,50.53,10,PM2_5
+1102,2026-12-08,Jakarta Timur,Industrial,82.77,128.12,41.08,41.75,8,PM2_5
+1101,2026-12-08,Jakarta Pusat,Traffic Corridor,82.77,128.12,41.08,41.75,8,PM2_5
+1098,2026-12-07,Tangerang Selatan,Residential,155.31,212.5,107.77,108.47,19,PM2_5
+1094,2026-12-07,Bekasi,Industrial,148.81,227.26,102.18,103.46,16,PM2_5
+1093,2026-12-07,Bandung,Green Belt,135.72,194.68,89.18,90.35,18,PM2_5
+1096,2026-12-07,Jakarta Timur,Industrial,104.41,135.84,59.02,60.34,14,PM2_5
+1095,2026-12-07,Jakarta Pusat,Traffic Corridor,103.85,135.84,59.02,60.34,13,PM2_5
+1097,2026-12-07,Surabaya,Commercial,75.45,181.54,39.31,39.86,5,PM2_5
+1092,2026-12-06,Tangerang Selatan,Residential,125.34,192.28,78.85,79.69,15,PM2_5
+1088,2026-12-06,Bekasi,Industrial,121.21,204.17,76.92,78.83,14,PM2_5
+1087,2026-12-06,Bandung,Green Belt,114.09,173.82,68.08,69.17,14,PM2_5
+1090,2026-12-06,Jakarta Timur,Industrial,99.01,146.07,55.65,57.19,11,PM2_5
+1089,2026-12-06,Jakarta Pusat,Traffic Corridor,99.01,146.07,55.65,57.19,11,PM2_5
+1091,2026-12-06,Surabaya,Commercial,88.22,183.0,49.59,51.5,8,PM2_5
+1086,2026-12-05,Tangerang Selatan,Residential,131.38,171.83,80.21,80.42,21,PM2_5
+1084,2026-12-05,Jakarta Timur,Industrial,129.6,161.58,76.43,76.96,21,PM2_5
+1083,2026-12-05,Jakarta Pusat,Traffic Corridor,129.6,161.58,76.43,76.96,21,PM2_5
+1082,2026-12-05,Bekasi,Industrial,112.89,157.23,67.9,68.38,14,PM2_5
+1081,2026-12-05,Bandung,Green Belt,112.89,150.66,68.39,68.9,13,PM2_5
+1085,2026-12-05,Surabaya,Commercial,106.19,164.32,60.09,61.87,12,PM2_5
+1075,2026-12-04,Bandung,Green Belt,150.82,221.71,101.37,103.1,21,PM2_5
+1076,2026-12-04,Bekasi,Industrial,150.41,275.62,103.45,105.31,18,PM2_5
+1080,2026-12-04,Tangerang Selatan,Residential,146.37,196.14,98.99,99.75,24,PM2_5
+1078,2026-12-04,Jakarta Timur,Industrial,132.44,175.69,85.64,86.49,24,PM2_5
+1077,2026-12-04,Jakarta Pusat,Traffic Corridor,132.44,175.69,85.64,86.49,24,PM2_5
+1079,2026-12-04,Surabaya,Commercial,92.97,159.94,49.27,52.14,5,PM2_5
+1074,2026-12-03,Tangerang Selatan,Residential,117.8,172.77,72.27,72.77,14,PM2_5
+1070,2026-12-03,Bekasi,Industrial,117.72,199.48,67.16,67.63,14,PM2_5
+1073,2026-12-03,Surabaya,Commercial,116.99,232.32,70.66,71.87,8,PM2_5
+1069,2026-12-03,Bandung,Green Belt,107.55,219.33,58.16,58.36,9,PM2_5
+1072,2026-12-03,Jakarta Timur,Industrial,101.09,153.16,58.45,58.85,12,PM2_5
+1071,2026-12-03,Jakarta Pusat,Traffic Corridor,101.09,153.16,58.45,58.85,12,PM2_5
+1067,2026-12-02,Surabaya,Commercial,129.3,280.28,80.94,81.55,21,PM2_5
+1063,2026-12-02,Bandung,Green Belt,110.48,171.83,64.33,64.56,14,PM2_5
+1068,2026-12-02,Tangerang Selatan,Residential,108.12,154.31,63.95,64.29,14,PM2_5
+1064,2026-12-02,Bekasi,Industrial,101.41,164.32,56.3,56.95,13,PM2_5
+1066,2026-12-02,Jakarta Timur,Industrial,83.69,135.84,42.58,43.16,7,PM2_5
+1065,2026-12-02,Jakarta Pusat,Traffic Corridor,83.69,135.84,42.58,43.16,7,PM2_5
+1057,2026-12-01,Bandung,Green Belt,102.63,149.93,57.15,57.43,10,PM2_5
+1062,2026-12-01,Tangerang Selatan,Residential,101.58,159.0,57.2,57.55,12,PM2_5
+1061,2026-12-01,Surabaya,Commercial,99.81,212.0,55.52,56.32,10,PM2_5
+1058,2026-12-01,Bekasi,Industrial,95.94,183.93,53.18,53.74,9,PM2_5
+1059,2026-12-01,Jakarta Pusat,Traffic Corridor,77.37,120.61,37.42,38.33,4,PM2_5
+1060,2026-12-01,Jakarta Timur,Industrial,77.34,120.61,37.42,38.33,4,PM2_5
+1056,2026-11-30,Tangerang Selatan,Residential,125.36,206.95,79.7,79.92,17,PM2_5
+1052,2026-11-30,Bekasi,Industrial,114.1,215.17,70.23,71.65,13,PM2_5
+1051,2026-11-30,Bandung,Green Belt,113.01,173.82,67.62,67.9,14,PM2_5
+1054,2026-11-30,Jakarta Timur,Industrial,84.04,129.79,42.91,43.72,7,PM2_5
+1053,2026-11-30,Jakarta Pusat,Traffic Corridor,84.04,129.79,42.91,43.72,7,PM2_5
+1055,2026-11-30,Surabaya,Commercial,67.3,98.52,28.95,29.99,0,PM2_5
+1050,2026-11-29,Tangerang Selatan,Residential,96.11,157.02,53.42,54.6,9,PM2_5
+1046,2026-11-29,Bekasi,Industrial,96.11,198.54,53.3,55.48,10,PM2_5
+1045,2026-11-29,Bandung,Green Belt,94.19,165.05,51.66,52.64,11,PM2_5
+1048,2026-11-29,Jakarta Timur,Industrial,79.85,118.0,39.07,40.92,4,PM2_5
+1047,2026-11-29,Jakarta Pusat,Traffic Corridor,79.46,114.98,38.7,40.26,4,PM2_5
+1049,2026-11-29,Surabaya,Commercial,71.45,123.01,32.9,35.47,4,PM2_5
+1044,2026-11-28,Tangerang Selatan,Residential,134.08,175.69,87.48,88.26,20,PM2_5
+1040,2026-11-28,Bekasi,Industrial,124.58,193.22,78.85,80.02,17,PM2_5
+1039,2026-11-28,Bandung,Green Belt,116.21,169.85,70.92,71.43,15,PM2_5
+1042,2026-11-28,Jakarta Timur,Industrial,95.8,124.26,52.23,52.89,10,PM2_5
+1041,2026-11-28,Jakarta Pusat,Traffic Corridor,95.8,124.26,52.23,52.89,10,PM2_5
+1043,2026-11-28,Surabaya,Commercial,63.56,87.07,26.18,27.2,0,PM2_5
+1038,2026-11-27,Tangerang Selatan,Residential,140.36,222.11,93.9,94.46,18,PM2_5
+1034,2026-11-27,Bekasi,Industrial,140.09,270.17,94.67,96.31,15,PM2_5
+1036,2026-11-27,Jakarta Timur,Industrial,114.07,154.83,69.51,70.38,15,PM2_5
+1035,2026-11-27,Jakarta Pusat,Traffic Corridor,114.07,154.83,69.51,70.38,15,PM2_5
+1033,2026-11-27,Bandung,Green Belt,103.69,161.92,59.78,60.2,12,PM2_5
+1037,2026-11-27,Surabaya,Commercial,101.96,211.5,60.21,61.81,8,PM2_5
+1028,2026-11-26,Bekasi,Industrial,137.06,246.09,91.51,92.33,15,PM2_5
+1032,2026-11-26,Tangerang Selatan,Residential,127.25,180.6,81.02,81.67,19,PM2_5
+1030,2026-11-26,Jakarta Timur,Industrial,115.83,172.77,71.12,71.49,15,PM2_5
+1029,2026-11-26,Jakarta Pusat,Traffic Corridor,115.83,172.77,71.12,71.49,15,PM2_5
+1031,2026-11-26,Surabaya,Commercial,102.18,169.85,59.58,60.07,12,PM2_5
+1027,2026-11-26,Bandung,Green Belt,95.91,141.48,50.11,50.46,10,PM2_5
+1022,2026-11-25,Bekasi,Industrial,151.51,241.04,101.92,103.24,20,PM2_5
+1026,2026-11-25,Tangerang Selatan,Residential,123.72,185.4,77.93,78.67,18,PM2_5
+1021,2026-11-25,Bandung,Green Belt,120.66,168.39,70.94,71.27,18,PM2_5
+1024,2026-11-25,Jakarta Timur,Industrial,119.79,159.0,73.94,74.48,17,PM2_5
+1023,2026-11-25,Jakarta Pusat,Traffic Corridor,119.79,159.0,73.94,74.48,17,PM2_5
+1025,2026-11-25,Surabaya,Commercial,108.48,149.93,63.09,63.73,13,PM2_5
