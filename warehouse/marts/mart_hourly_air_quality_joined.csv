@@ -1,178 +1,178 @@
 station_id,station_name,city,zone_type,full_timestamp,time_of_day_band,pm2_5_ugm3,pm10_ugm3,no2_ugm3,so2_ugm3,co_ugm3,o3_ugm3,ispu_score,kategori_ispu,dominant_pollutant,dispersion_potential,is_anomaly_alert,data_source
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T23:00,Malam,71.5,71.5,70.3,18.1,3250.0,4.0,117.69,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T23:00,Malam,50.2,50.2,41.9,16.1,954.0,45.0,93.6,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T23:00,Malam,58.3,58.7,98.3,62.3,3092.0,22.0,103.92,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T23:00,Malam,58.3,58.7,98.3,62.3,2808.0,22.0,103.92,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T23:00,Malam,34.6,34.7,45.1,22.0,2273.0,23.0,74.39,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T23:00,Malam,50.8,50.8,89.2,48.2,1802.0,17.0,94.34,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T22:00,Malam,62.6,62.9,77.3,20.1,3339.0,1.0,108.41,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T22:00,Malam,68.5,68.7,45.3,17.7,941.0,43.0,114.56,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T22:00,Malam,52.0,53.1,94.7,61.7,3296.0,24.0,95.81,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T22:00,Malam,52.0,53.1,94.7,61.7,3133.0,24.0,95.81,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T22:00,Malam,25.1,25.1,48.0,23.8,2605.0,22.0,62.7,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T22:00,Malam,47.1,47.1,94.0,52.1,1858.0,17.0,89.78,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T21:00,Malam,49.8,50.2,78.6,18.6,3366.0,4.0,93.11,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T21:00,Malam,70.8,70.8,48.1,19.1,936.0,40.0,116.96,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T21:00,Malam,55.1,55.9,86.7,59.4,3379.0,25.0,99.63,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T21:00,Malam,55.1,55.9,86.7,59.4,3201.0,25.0,99.63,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T21:00,Malam,19.6,19.6,49.1,23.6,2764.0,20.0,55.92,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T21:00,Malam,73.6,73.6,100.0,55.0,1919.0,13.0,119.88,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T20:00,Malam,33.3,33.3,76.2,15.4,3300.0,12.0,72.79,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T20:00,Malam,68.5,68.7,50.0,20.2,937.0,36.0,114.56,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T20:00,Malam,59.8,60.5,75.6,55.5,3366.0,27.0,105.49,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T20:00,Malam,59.8,60.5,75.6,55.5,3112.0,27.0,105.49,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T20:00,Malam,28.0,28.4,49.0,22.6,2800.0,19.0,66.27,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T20:00,Malam,91.7,91.7,105.3,57.0,1975.0,9.0,138.76,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T19:00,Malam,30.4,30.4,70.5,13.4,3059.0,25.0,69.22,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T19:00,Malam,64.5,64.7,48.0,19.9,903.0,39.0,110.39,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T19:00,Malam,53.0,53.7,64.5,49.4,3190.0,31.0,97.05,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T19:00,Malam,53.0,53.7,64.5,49.4,2883.0,31.0,97.05,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T19:00,Malam,32.8,34.1,45.9,21.9,2663.0,25.0,72.18,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T19:00,Malam,82.4,82.4,103.2,55.7,1949.0,14.0,129.06,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T18:00,Malam,42.6,42.7,60.2,14.2,2505.0,45.0,84.24,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T18:00,Malam,39.1,39.3,39.0,16.8,806.0,52.0,79.93,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T18:00,Malam,38.4,39.6,53.8,39.3,2741.0,37.0,79.07,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T18:00,Malam,38.4,39.6,53.8,39.3,2436.0,37.0,79.07,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T18:00,Malam,30.3,31.2,37.6,21.9,2241.0,41.0,69.1,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T18:00,Malam,65.4,65.7,88.0,48.5,1771.0,34.0,111.33,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T17:00,Sore,38.8,38.9,46.6,16.1,1775.0,71.0,79.56,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T17:00,Sore,27.4,27.7,26.0,12.4,675.0,71.0,65.53,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T17:00,Sore,21.0,22.2,43.1,27.1,2130.0,46.0,57.65,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T17:00,Sore,21.0,22.2,43.1,27.1,1849.0,46.0,57.65,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T17:00,Sore,19.6,20.1,26.4,22.3,1648.0,64.0,55.92,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T17:00,Sore,46.1,46.4,65.5,38.0,1512.0,64.0,88.55,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T16:00,Sore,44.8,44.9,34.5,17.6,1205.0,95.0,86.95,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T16:00,Sore,27.5,27.8,15.4,9.2,561.0,89.0,65.65,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T16:00,Sore,17.6,18.5,33.9,17.9,1624.0,56.0,53.46,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T16:00,Sore,17.6,18.5,33.9,17.9,1370.0,56.0,53.46,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T16:00,Sore,18.7,19.2,17.4,23.0,1169.0,88.0,54.82,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T16:00,Sore,45.2,45.4,46.1,30.2,1300.0,94.0,87.44,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T15:00,Sore,49.7,49.8,24.9,17.4,949.0,115.0,92.98,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T15:00,Sore,21.4,21.6,9.6,8.7,474.0,106.0,58.14,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T15:00,Sore,14.9,15.8,26.3,14.1,1308.0,70.0,48.06,Baik,PM2_5,Sedang,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T15:00,Sore,14.9,15.8,26.3,14.1,1080.0,70.0,48.06,Baik,PM2_5,Rendah,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T15:00,Sore,18.6,19.0,12.3,23.4,900.0,114.0,54.69,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T15:00,Sore,32.6,32.9,32.9,27.4,1167.0,128.0,71.93,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T14:00,Siang,36.8,36.9,16.8,16.8,852.0,134.0,77.1,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T14:00,Siang,22.6,22.9,6.1,9.5,405.0,123.0,59.62,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T14:00,Siang,21.5,22.4,20.1,13.2,1097.0,85.0,58.26,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T14:00,Siang,21.5,22.4,20.1,13.2,897.0,85.0,58.26,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T14:00,Siang,20.8,21.2,9.3,24.2,747.0,141.0,59.91,Sedang,O3,Sedang,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T14:00,Siang,35.5,35.9,22.9,27.3,1081.0,163.0,75.5,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T13:00,Siang,32.6,32.7,11.3,17.2,780.0,150.0,71.93,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T13:00,Siang,23.0,23.2,4.1,10.5,375.0,136.0,60.11,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T13:00,Siang,14.6,15.4,16.5,13.2,1005.0,96.0,47.1,Baik,PM2_5,Sedang,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T13:00,Siang,14.6,15.4,16.5,13.2,825.0,96.0,47.1,Baik,PM2_5,Sedang,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T13:00,Siang,22.8,23.1,8.7,27.3,714.0,158.0,67.16,Sedang,O3,Sedang,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T13:00,Siang,32.7,32.8,17.7,28.5,1083.0,184.0,78.25,Sedang,O3,Sedang,0,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T12:00,Siang,28.5,28.6,8.0,20.1,659.0,169.0,71.85,Sedang,O3,Sedang,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T12:00,Siang,25.0,25.2,2.2,11.4,367.0,148.0,62.9,Sedang,O3,Rendah,0,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T12:00,Siang,15.8,16.6,14.8,11.9,987.0,100.0,51.25,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T12:00,Siang,15.8,16.6,14.8,11.9,831.0,100.0,51.25,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T12:00,Siang,25.5,25.7,10.6,35.0,851.0,163.0,69.3,Sedang,O3,Sedang,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T12:00,Siang,33.2,33.4,18.0,30.6,1168.0,183.0,77.82,Sedang,O3,Sedang,0,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T11:00,Siang,31.7,31.9,7.3,24.1,563.0,185.0,78.68,Sedang,O3,Sedang,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T11:00,Siang,28.9,29.1,1.9,12.6,398.0,157.0,67.37,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T11:00,Siang,19.4,20.3,15.7,11.4,1088.0,99.0,55.68,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T11:00,Siang,19.4,20.3,15.7,11.4,947.0,99.0,55.68,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T11:00,Siang,26.9,27.1,14.9,44.9,1108.0,158.0,67.16,Sedang,O3,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T11:00,Siang,34.3,34.6,23.0,34.0,1341.0,167.0,74.02,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T10:00,Pagi,40.6,40.9,12.2,26.5,584.0,181.0,81.78,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T10:00,Pagi,32.9,33.1,6.1,14.1,549.0,152.0,72.3,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T10:00,Pagi,19.3,20.1,22.2,15.8,1457.0,93.0,55.56,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T10:00,Pagi,19.3,20.1,22.2,15.8,1274.0,93.0,55.56,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T10:00,Pagi,27.5,27.7,20.7,52.4,1339.0,145.0,65.65,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T10:00,Pagi,36.0,36.1,32.1,39.4,1650.0,143.0,76.12,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T09:00,Pagi,52.4,52.5,27.4,25.8,829.0,141.0,96.31,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T09:00,Pagi,38.8,38.8,18.3,16.2,938.0,121.0,79.56,Sedang,PM2_5,Sedang,0,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T09:00,Pagi,27.7,28.4,38.9,30.2,2339.0,79.0,65.9,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T09:00,Pagi,27.7,28.4,38.9,30.2,2000.0,79.0,65.9,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T09:00,Pagi,30.2,30.3,28.3,56.0,1536.0,120.0,68.97,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T09:00,Pagi,45.5,45.6,47.9,49.1,2194.0,106.0,87.81,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T08:00,Pagi,69.2,69.4,48.2,23.6,1191.0,80.0,115.29,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T08:00,Pagi,64.0,64.3,35.1,18.5,1445.0,76.0,109.87,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T08:00,Pagi,40.0,40.5,61.3,49.5,3488.0,60.0,81.04,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T08:00,Pagi,40.0,40.5,61.3,49.5,2937.0,60.0,81.04,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T08:00,Pagi,36.9,37.0,37.5,57.0,1707.0,86.0,77.22,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T08:00,Pagi,65.2,65.2,67.8,60.6,2875.0,60.0,111.12,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T07:00,Pagi,120.1,120.6,62.8,22.0,1441.0,33.0,168.39,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T07:00,Pagi,95.0,96.9,49.8,20.4,1793.0,39.0,142.21,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T07:00,Pagi,71.5,72.2,78.6,62.4,4319.0,45.0,117.69,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T07:00,Pagi,71.5,72.2,78.6,62.4,3618.0,45.0,117.69,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T07:00,Pagi,53.7,54.2,47.0,55.2,1731.0,56.0,97.91,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T07:00,Pagi,108.0,108.0,83.2,67.4,3450.0,25.0,155.77,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T06:00,Pagi,105.9,106.2,65.1,21.8,1421.0,12.0,153.58,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T06:00,Pagi,112.0,114.3,60.1,21.2,1806.0,19.0,159.94,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T06:00,Pagi,83.6,84.3,85.6,62.6,4462.0,39.0,130.31,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T06:00,Pagi,83.6,84.3,85.6,62.6,3748.0,39.0,130.31,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T06:00,Pagi,99.9,102.9,57.3,48.1,1450.0,33.0,147.32,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T06:00,Pagi,114.8,115.0,89.5,64.8,3815.0,9.0,162.86,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T05:00,Pagi,94.5,94.8,61.2,22.1,1289.0,4.0,141.68,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T05:00,Pagi,135.0,137.8,68.3,21.5,1660.0,7.0,183.93,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T05:00,Pagi,80.8,81.3,87.6,56.4,4287.0,37.0,127.39,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T05:00,Pagi,80.8,81.3,87.6,56.4,3621.0,37.0,127.39,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T05:00,Pagi,103.6,106.2,67.8,38.1,1022.0,14.0,151.18,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T05:00,Pagi,110.1,110.1,91.3,57.5,4075.0,4.0,157.96,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T04:00,Dini Hari,93.8,94.1,58.6,22.5,1289.0,0.0,140.95,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T04:00,Dini Hari,140.2,143.4,74.6,22.2,1599.0,0.0,189.36,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T04:00,Dini Hari,79.2,79.4,89.2,51.9,4316.0,36.0,125.72,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T04:00,Dini Hari,79.2,79.4,89.2,51.9,3655.0,36.0,125.72,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T04:00,Dini Hari,93.4,96.2,75.6,31.7,800.0,2.0,140.54,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T04:00,Dini Hari,104.5,104.5,93.3,52.1,4299.0,1.0,152.12,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T03:00,Dini Hari,96.9,98.0,59.6,22.6,1549.0,0.0,144.19,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T03:00,Dini Hari,144.4,147.6,79.1,23.9,1777.0,0.0,193.74,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T03:00,Dini Hari,79.4,79.6,91.9,52.1,4874.0,36.0,125.93,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T03:00,Dini Hari,79.4,79.6,91.9,52.1,4119.0,36.0,125.93,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T03:00,Dini Hari,98.5,101.5,79.3,32.3,950.0,0.0,145.86,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T03:00,Dini Hari,100.8,100.8,97.4,51.8,4519.0,0.0,148.26,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T02:00,Dini Hari,102.0,103.1,61.9,22.7,1941.0,0.0,149.51,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T02:00,Dini Hari,143.9,147.6,81.7,25.9,2040.0,0.0,193.22,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T02:00,Dini Hari,78.7,78.9,94.4,54.0,5638.0,38.0,125.2,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T02:00,Dini Hari,78.7,78.9,94.4,54.0,4744.0,38.0,125.2,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T02:00,Dini Hari,95.9,97.6,80.3,36.5,1306.0,4.0,143.15,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T02:00,Dini Hari,99.0,99.0,101.8,53.5,4702.0,1.0,146.38,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T01:00,Dini Hari,99.2,100.4,65.3,23.9,2326.0,0.0,146.59,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T01:00,Dini Hari,133.2,136.0,82.3,27.6,2175.0,0.0,182.06,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T01:00,Dini Hari,76.4,76.4,97.0,55.8,6156.0,40.0,122.8,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T01:00,Dini Hari,76.4,76.4,97.0,55.8,5142.0,40.0,122.8,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T01:00,Dini Hari,97.3,97.8,79.6,40.2,1718.0,11.0,144.61,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T01:00,Dini Hari,94.1,94.1,105.5,55.0,4824.0,3.0,141.27,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T00:00,Dini Hari,94.5,95.7,70.6,27.3,2707.0,0.0,141.68,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T00:00,Dini Hari,117.1,119.0,81.0,28.9,2045.0,6.0,165.26,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T00:00,Dini Hari,67.5,67.5,100.5,57.5,6220.0,42.0,113.52,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T00:00,Dini Hari,67.5,67.5,100.5,57.5,5064.0,42.0,113.52,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T00:00,Dini Hari,94.1,94.1,77.3,42.2,2234.0,19.0,141.27,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T00:00,Dini Hari,85.7,85.7,108.7,55.7,4916.0,6.0,132.5,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-09T23:00,Malam,89.9,91.0,77.2,31.8,3082.0,0.0,136.89,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-09T23:00,Malam,111.1,112.2,77.8,29.9,1786.0,16.0,159.0,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-09T23:00,Malam,60.8,60.8,104.2,59.1,6039.0,45.0,106.53,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-09T23:00,Malam,60.8,60.8,104.2,59.1,4757.0,45.0,106.53,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-09T23:00,Malam,84.5,84.5,73.3,43.7,2807.0,28.0,131.25,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-09T23:00,Malam,88.2,88.2,111.2,56.2,4946.0,9.0,135.11,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-09T22:00,Malam,86.4,87.5,82.7,34.6,3300.0,2.0,133.23,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-09T22:00,Malam,108.0,108.5,72.5,29.3,1597.0,27.0,155.77,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-09T22:00,Malam,64.0,64.0,106.6,59.5,5791.0,48.0,109.87,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-09T22:00,Malam,64.0,64.0,106.6,59.5,4580.0,48.0,109.87,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-09T22:00,Malam,77.5,77.5,68.8,43.8,3144.0,39.0,123.95,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-09T22:00,Malam,85.0,85.0,112.1,55.8,4792.0,15.0,131.77,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-09T21:00,Malam,70.8,71.7,88.4,34.4,3307.0,4.0,116.96,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-09T21:00,Malam,92.4,92.4,64.4,26.2,1600.0,39.0,139.49,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-09T21:00,Malam,69.6,69.6,109.1,58.5,5543.0,49.0,115.71,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-09T21:00,Malam,69.6,69.6,109.1,58.5,4799.0,49.0,115.71,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-09T21:00,Malam,75.4,75.4,64.8,41.3,3086.0,49.0,121.76,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-09T21:00,Malam,88.0,88.0,112.2,53.8,4350.0,20.0,134.9,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-09T20:00,Malam,51.1,51.5,93.0,32.6,3157.0,7.0,94.71,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-09T20:00,Malam,73.1,73.1,54.2,21.5,1671.0,53.0,119.36,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-09T20:00,Malam,59.3,59.4,110.3,56.3,5228.0,51.0,104.96,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-09T20:00,Malam,59.3,59.4,110.3,56.3,5147.0,51.0,104.96,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-09T20:00,Malam,62.2,62.2,60.4,37.4,2793.0,60.0,107.99,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-09T20:00,Malam,76.4,76.6,110.7,51.0,3723.0,27.0,122.8,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-09T19:00,Malam,44.2,44.2,91.3,30.5,2866.0,19.0,86.21,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-09T19:00,Malam,57.9,57.9,43.9,17.5,1641.0,68.0,103.5,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
-STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-09T19:00,Malam,54.6,55.2,104.8,52.2,4822.0,60.0,99.02,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-09T19:00,Malam,54.6,55.2,104.8,52.2,5177.0,60.0,99.02,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-09T19:00,Malam,53.1,53.2,53.6,34.4,2455.0,76.0,97.17,Sedang,PM2_5,Rendah,0,open_meteo_api
-STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-09T19:00,Malam,70.5,70.5,104.2,48.8,3102.0,44.0,116.65,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T23:00,Malam,47.4,48.0,77.7,31.1,3250.0,7.0,90.15,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T23:00,Malam,59.5,60.5,58.1,19.6,954.0,17.0,105.17,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T23:00,Malam,78.9,79.4,93.6,71.4,3092.0,27.0,125.41,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T23:00,Malam,78.9,79.4,93.6,71.4,2808.0,27.0,125.41,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T23:00,Malam,31.4,31.4,40.5,22.9,2273.0,41.0,70.45,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T23:00,Malam,97.3,97.6,101.8,61.2,1802.0,3.0,144.61,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T22:00,Malam,34.9,34.9,79.8,33.2,3339.0,11.0,74.76,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T22:00,Malam,86.8,88.5,60.9,21.5,941.0,17.0,133.65,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T22:00,Malam,73.6,73.8,93.3,72.7,3296.0,30.0,119.88,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T22:00,Malam,73.6,73.8,93.3,72.7,3133.0,30.0,119.88,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T22:00,Malam,40.2,40.5,42.7,24.0,2605.0,42.0,81.29,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T22:00,Malam,116.6,117.3,105.0,66.0,1858.0,3.0,164.74,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T21:00,Malam,73.8,74.0,80.4,32.5,3366.0,15.0,120.09,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T21:00,Malam,86.1,87.8,61.2,21.2,936.0,19.0,132.92,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T21:00,Malam,64.3,64.5,91.0,63.8,3379.0,31.0,110.18,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T21:00,Malam,64.3,64.5,91.0,63.8,3201.0,31.0,110.18,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T21:00,Malam,41.8,41.9,48.4,26.8,2764.0,39.0,83.26,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T21:00,Malam,97.8,97.8,105.7,61.0,1919.0,5.0,145.13,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T20:00,Malam,65.2,65.2,79.5,30.3,3300.0,21.0,111.12,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T20:00,Malam,81.0,82.4,59.6,19.7,937.0,24.0,127.6,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T20:00,Malam,51.6,52.3,86.8,49.6,3366.0,33.0,95.32,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T20:00,Malam,51.6,52.3,86.8,49.6,3112.0,33.0,95.32,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T20:00,Malam,44.6,44.7,55.2,30.5,2800.0,36.0,86.7,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T20:00,Malam,77.3,77.3,104.0,50.9,1975.0,8.0,123.74,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T19:00,Malam,53.2,53.3,75.4,27.8,3059.0,32.0,97.29,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T19:00,Malam,65.0,65.9,53.7,17.4,903.0,34.0,110.91,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T19:00,Malam,41.7,42.7,78.5,37.3,3190.0,41.0,83.13,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T19:00,Malam,41.7,42.7,78.5,37.3,2883.0,41.0,83.13,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T19:00,Malam,47.4,47.6,56.4,32.5,2663.0,39.0,90.15,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T19:00,Malam,59.0,59.0,97.3,42.3,1949.0,19.0,104.65,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T18:00,Malam,38.8,38.8,66.1,25.3,2505.0,52.0,79.56,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T18:00,Malam,43.8,44.1,40.0,13.8,806.0,55.0,85.72,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T18:00,Malam,41.4,42.6,62.3,29.2,2741.0,61.0,82.76,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T18:00,Malam,41.4,42.6,62.3,29.2,2436.0,61.0,82.76,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T18:00,Malam,34.6,35.0,47.2,31.1,2241.0,53.0,74.39,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T18:00,Malam,61.5,61.5,81.8,37.5,1771.0,43.0,107.26,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T17:00,Sore,44.0,44.0,53.6,22.5,1775.0,76.0,85.96,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T17:00,Sore,22.3,22.5,22.1,9.4,675.0,82.0,59.25,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T17:00,Sore,22.7,24.1,42.0,23.0,2130.0,87.0,59.74,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T17:00,Sore,22.7,24.1,42.0,23.0,1849.0,87.0,59.74,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T17:00,Sore,21.8,22.4,32.4,28.0,1648.0,74.0,58.63,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T17:00,Sore,44.2,44.4,61.4,34.1,1512.0,75.0,86.21,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T16:00,Sore,48.0,48.0,41.8,20.4,1205.0,100.0,90.89,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T16:00,Sore,17.2,17.4,8.8,6.4,561.0,105.0,52.97,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T16:00,Sore,15.9,17.3,26.7,18.9,1624.0,109.0,51.37,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T16:00,Sore,15.9,17.3,26.7,18.9,1370.0,109.0,51.37,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T16:00,Sore,20.8,21.3,20.6,26.3,1169.0,98.0,57.4,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T16:00,Sore,37.6,37.8,44.9,31.8,1300.0,101.0,78.09,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T15:00,Sore,36.1,36.1,31.7,19.4,949.0,122.0,76.24,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T15:00,Sore,16.1,16.3,4.2,6.0,474.0,122.0,51.81,Sedang,O3,Rendah,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T15:00,Sore,15.7,17.0,19.9,16.6,1308.0,124.0,52.66,Sedang,O3,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T15:00,Sore,15.7,17.0,19.9,16.6,1080.0,124.0,52.66,Sedang,O3,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T15:00,Sore,23.6,23.9,14.5,26.9,900.0,129.0,60.85,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T15:00,Sore,30.3,30.5,35.9,30.1,1167.0,117.0,69.1,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T14:00,Siang,33.5,33.5,22.3,19.1,852.0,142.0,73.04,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T14:00,Siang,17.9,18.1,4.1,7.0,405.0,135.0,57.35,Sedang,O3,Sedang,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T14:00,Siang,17.5,18.5,18.2,16.3,1097.0,136.0,57.78,Sedang,O3,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T14:00,Siang,17.5,18.5,18.2,16.3,897.0,136.0,57.78,Sedang,O3,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T14:00,Siang,28.1,28.5,11.3,28.9,747.0,163.0,69.3,Sedang,O3,Sedang,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T14:00,Siang,28.9,29.0,30.9,29.4,1081.0,127.0,67.37,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T13:00,Siang,34.0,34.0,15.2,19.0,780.0,156.0,73.65,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T13:00,Siang,19.6,19.7,4.9,8.5,375.0,144.0,61.19,Sedang,O3,Sedang,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T13:00,Siang,19.0,19.6,19.8,19.1,1005.0,140.0,59.49,Sedang,O3,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T13:00,Siang,19.0,19.6,19.8,19.1,825.0,140.0,59.49,Sedang,O3,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T13:00,Siang,26.7,27.0,10.9,32.7,714.0,183.0,77.82,Sedang,O3,Sedang,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T13:00,Siang,29.6,29.7,28.5,30.6,1083.0,134.0,68.24,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T12:00,Siang,23.4,23.4,9.9,19.2,659.0,165.0,70.15,Sedang,O3,Sedang,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T12:00,Siang,19.3,19.4,5.0,10.2,367.0,152.0,64.6,Sedang,O3,Rendah,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T12:00,Siang,19.0,19.2,25.2,26.5,987.0,135.0,57.35,Sedang,O3,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T12:00,Siang,19.0,19.2,25.2,26.5,831.0,135.0,57.35,Sedang,O3,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T12:00,Siang,29.5,29.6,14.3,40.2,851.0,183.0,77.82,Sedang,O3,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T12:00,Siang,26.1,26.1,28.7,35.1,1168.0,141.0,63.93,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T11:00,Siang,22.3,22.3,6.8,19.6,563.0,168.0,71.43,Sedang,O3,Sedang,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T11:00,Siang,21.2,21.2,6.0,12.2,398.0,157.0,66.74,Sedang,O3,Rendah,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T11:00,Siang,24.6,24.7,34.1,37.0,1088.0,123.0,62.08,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T11:00,Siang,24.6,24.7,34.1,37.0,947.0,123.0,62.08,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T11:00,Siang,31.9,32.0,20.5,49.4,1108.0,170.0,72.28,Sedang,O3,Sedang,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T11:00,Siang,31.0,31.1,31.6,41.5,1341.0,144.0,69.96,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T10:00,Pagi,19.8,19.8,9.0,20.2,584.0,156.0,66.31,Sedang,O3,Sedang,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T10:00,Pagi,22.1,22.2,9.0,14.2,549.0,151.0,64.18,Sedang,O3,Rendah,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T10:00,Pagi,26.8,27.0,43.5,46.5,1457.0,108.0,64.79,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T10:00,Pagi,26.8,27.0,43.5,46.5,1274.0,108.0,64.79,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T10:00,Pagi,31.2,31.2,26.5,54.8,1339.0,149.0,70.21,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T10:00,Pagi,31.0,31.1,36.0,46.2,1650.0,136.0,69.96,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T09:00,Pagi,19.7,19.7,20.7,21.0,829.0,116.0,56.05,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T09:00,Pagi,27.5,27.5,15.8,16.2,938.0,123.0,65.65,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T09:00,Pagi,31.5,31.7,53.8,54.2,2339.0,88.0,70.58,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T09:00,Pagi,31.5,31.7,53.8,54.2,2000.0,88.0,70.58,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T09:00,Pagi,31.0,31.2,31.6,52.8,1536.0,116.0,69.96,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T09:00,Pagi,35.2,35.2,42.9,47.3,2194.0,107.0,75.13,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T08:00,Pagi,35.7,35.7,37.7,22.0,1191.0,62.0,75.75,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T08:00,Pagi,35.9,35.9,24.5,18.1,1445.0,84.0,75.99,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T08:00,Pagi,39.3,39.5,64.6,61.0,3488.0,66.0,80.18,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T08:00,Pagi,39.3,39.5,64.6,61.0,2937.0,66.0,80.18,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T08:00,Pagi,30.6,31.3,36.5,47.0,1707.0,76.0,69.47,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T08:00,Pagi,42.8,42.8,51.3,46.7,2875.0,68.0,84.49,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T07:00,Pagi,77.8,78.0,50.1,22.7,1441.0,22.0,124.26,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T07:00,Pagi,42.4,42.4,30.8,19.4,1793.0,56.0,83.99,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T07:00,Pagi,43.9,44.0,72.3,65.7,4319.0,50.0,85.84,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T07:00,Pagi,43.9,44.0,72.3,65.7,3618.0,50.0,85.84,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T07:00,Pagi,34.2,35.9,39.9,42.5,1731.0,47.0,73.9,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T07:00,Pagi,48.2,48.3,57.3,46.1,3450.0,39.0,91.14,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T06:00,Pagi,79.2,79.2,56.0,17.6,1421.0,11.0,125.72,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T06:00,Pagi,66.8,67.1,40.1,13.2,1806.0,24.0,112.79,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T06:00,Pagi,53.2,53.2,68.3,54.2,4462.0,35.0,97.29,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T06:00,Pagi,53.2,53.2,68.3,54.2,3748.0,35.0,97.29,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T06:00,Pagi,71.9,73.3,51.0,33.3,1450.0,29.0,118.11,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T06:00,Pagi,58.2,58.2,64.1,46.3,3815.0,19.0,103.82,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T05:00,Pagi,76.8,77.1,54.4,17.0,1289.0,4.0,123.22,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T05:00,Pagi,65.7,65.9,44.3,12.5,1660.0,14.0,111.64,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T05:00,Pagi,49.6,49.6,69.6,50.5,4287.0,31.0,92.86,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T05:00,Pagi,49.6,49.6,69.6,50.5,3621.0,31.0,92.86,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T05:00,Pagi,77.8,79.4,68.3,33.3,1022.0,12.0,124.26,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T05:00,Pagi,53.3,53.3,64.0,40.5,4075.0,12.0,97.41,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T04:00,Dini Hari,78.0,78.0,53.7,16.8,1289.0,0.0,124.47,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T04:00,Dini Hari,71.5,71.9,46.8,12.5,1599.0,10.0,117.69,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T04:00,Dini Hari,44.6,44.6,70.8,47.3,4316.0,29.0,86.7,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T04:00,Dini Hari,44.6,44.6,70.8,47.3,3655.0,29.0,86.7,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T04:00,Dini Hari,113.2,115.3,81.4,34.6,800.0,0.0,161.19,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T04:00,Dini Hari,52.5,52.5,64.0,36.4,4299.0,10.0,96.43,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T03:00,Dini Hari,71.0,71.2,55.6,17.0,1549.0,0.0,117.17,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T03:00,Dini Hari,74.3,74.5,46.7,13.5,1777.0,14.0,120.61,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T03:00,Dini Hari,40.6,40.6,73.0,46.2,4874.0,29.0,81.78,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T03:00,Dini Hari,40.6,40.6,73.0,46.2,4119.0,29.0,81.78,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T03:00,Dini Hari,163.4,166.7,86.6,38.2,950.0,0.0,213.78,Sangat Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T03:00,Dini Hari,50.9,50.9,64.8,35.8,4519.0,12.0,94.46,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T02:00,Dini Hari,64.0,64.3,58.3,17.6,1941.0,1.0,109.87,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T02:00,Dini Hari,59.1,59.3,44.8,15.2,2040.0,25.0,104.76,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T02:00,Dini Hari,39.2,39.2,75.1,45.7,5638.0,31.0,80.06,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T02:00,Dini Hari,39.2,39.2,75.1,45.7,4744.0,31.0,80.06,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T02:00,Dini Hari,164.4,167.6,87.4,43.2,1306.0,0.0,214.77,Sangat Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T02:00,Dini Hari,46.8,46.8,65.6,36.9,4702.0,18.0,89.41,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T01:00,Dini Hari,56.3,57.0,62.0,19.1,2326.0,3.0,101.83,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T01:00,Dini Hari,58.3,58.3,43.7,16.8,2175.0,35.0,103.92,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T01:00,Dini Hari,39.3,39.3,77.2,45.4,6156.0,34.0,80.18,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T01:00,Dini Hari,39.3,39.3,77.2,45.4,5142.0,34.0,80.18,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T01:00,Dini Hari,149.0,152.3,87.3,46.7,1718.0,1.0,198.54,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T01:00,Dini Hari,44.2,44.2,67.5,38.0,4824.0,23.0,86.21,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-10T00:00,Dini Hari,46.6,47.1,67.2,22.1,2707.0,3.0,89.17,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-10T00:00,Dini Hari,59.0,59.0,44.6,18.3,2045.0,42.0,104.65,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-10T00:00,Dini Hari,38.9,39.0,78.7,45.1,6220.0,38.0,79.69,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-10T00:00,Dini Hari,38.9,39.0,78.7,45.1,5064.0,38.0,79.69,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-10T00:00,Dini Hari,130.4,133.6,88.6,47.3,2234.0,0.0,179.14,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-10T00:00,Dini Hari,43.2,43.2,70.5,38.5,4916.0,26.0,84.98,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-09T23:00,Malam,54.8,54.9,73.3,26.0,3082.0,3.0,99.26,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-09T23:00,Malam,55.6,55.6,46.3,19.8,1786.0,47.0,101.1,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-09T23:00,Malam,37.8,38.0,80.2,45.2,6039.0,42.0,78.33,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-09T23:00,Malam,37.8,38.0,80.2,45.2,4757.0,42.0,78.33,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-09T23:00,Malam,114.8,117.3,88.8,46.3,2807.0,0.0,162.86,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-09T23:00,Malam,43.5,43.5,74.5,39.0,4946.0,28.0,85.35,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-09T22:00,Malam,77.3,78.2,78.8,28.7,3300.0,3.0,123.74,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-09T22:00,Malam,57.5,57.5,47.9,20.6,1597.0,51.0,103.09,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-09T22:00,Malam,40.9,41.0,83.9,46.1,5791.0,44.0,82.15,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-09T22:00,Malam,40.9,41.0,83.9,46.1,4580.0,44.0,82.15,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-09T22:00,Malam,98.0,100.6,84.3,45.1,3144.0,6.0,145.34,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-09T22:00,Malam,56.1,56.2,80.0,40.2,4792.0,29.0,101.63,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-09T21:00,Malam,71.7,72.2,83.3,29.4,3307.0,5.0,117.9,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-09T21:00,Malam,65.2,65.2,49.2,20.3,1600.0,51.0,111.12,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-09T21:00,Malam,45.2,45.3,92.3,48.7,5543.0,42.0,87.44,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-09T21:00,Malam,45.2,45.3,92.3,48.7,4799.0,42.0,87.44,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-09T21:00,Malam,88.5,91.0,70.4,43.8,3086.0,26.0,135.43,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-09T21:00,Malam,57.6,57.7,88.7,42.8,4350.0,30.0,103.19,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-09T20:00,Malam,73.3,73.6,87.2,28.9,3157.0,8.0,119.57,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-09T20:00,Malam,74.7,75.2,50.3,19.3,1671.0,49.0,121.03,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-09T20:00,Malam,51.6,51.8,102.9,52.2,5228.0,38.0,95.32,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-09T20:00,Malam,51.6,51.8,102.9,52.2,5147.0,38.0,95.32,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-09T20:00,Malam,52.6,54.8,51.7,42.2,2793.0,52.0,96.55,Sedang,PM2_5,Sedang,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-09T20:00,Malam,62.9,62.9,99.0,46.1,3723.0,31.0,108.72,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-09T19:00,Malam,51.9,52.2,89.9,28.5,2866.0,10.0,95.69,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-09T19:00,Malam,62.4,62.4,51.1,18.5,1641.0,47.0,108.2,Tidak Sehat,PM2_5,Sedang,1,open_meteo_api
+STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-09T19:00,Malam,50.4,51.0,110.5,54.8,4822.0,35.0,93.84,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-JKT-02,Kawasan Industri Pulogadung,Jakarta Timur,Industrial,2026-12-09T19:00,Malam,50.4,51.0,110.5,54.8,5177.0,35.0,93.84,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-SBY-01,Tunjungan Commercial Hub,Surabaya,Commercial,2026-12-09T19:00,Malam,34.7,36.4,38.1,41.0,2455.0,71.0,74.52,Sedang,PM2_5,Rendah,0,open_meteo_api
+STN-TGS-01,BSD Residential Zone,Tangerang Selatan,Residential,2026-12-09T19:00,Malam,58.6,58.6,106.4,48.4,3102.0,31.0,104.23,Tidak Sehat,PM2_5,Rendah,1,open_meteo_api
 STN-BDG-01,Dago Green Belt & Park,Bandung,Green Belt,2026-12-09T18:00,Malam,49.5,49.5,78.5,28.1,2344.0,46.0,92.74,Sedang,PM2_5,Rendah,0,open_meteo_api
 STN-BKS-01,Jababeka Industrial Estate,Bekasi,Industrial,2026-12-09T18:00,Malam,46.0,46.1,33.2,14.5,1396.0,83.0,88.43,Sedang,PM2_5,Sedang,0,open_meteo_api
 STN-JKT-01,Bundaran HI Traffic Corridor,Jakarta Pusat,Traffic Corridor,2026-12-09T18:00,Malam,47.5,48.2,86.7,44.1,4281.0,80.0,90.27,Sedang,PM2_5,Rendah,0,open_meteo_api
