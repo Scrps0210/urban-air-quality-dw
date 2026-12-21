@@ -4,21 +4,21 @@
 
 | Stasiun & Zona | Rata-rata ISPU | Maksimum ISPU | Rata-rata PM2.5 (µg/m³) |
 |---|---:|---:|---:|
-| Bekasi (Industrial) | 117.6 | 275.62 | 72.52 |
-| Tangerang Selatan (Residential) | 116.37 | 222.11 | 71.11 |
-| Bandung (Green Belt) | 105.45 | 221.71 | 60.41 |
-| Jakarta Timur (Industrial) | 94.93 | 175.69 | 52.12 |
-| Jakarta Pusat (Traffic Corridor) | 94.9 | 175.69 | 52.1 |
-| Surabaya (Commercial) | 94.28 | 280.28 | 51.74 |
+| Bekasi (Industrial) | 117.76 | 275.62 | 72.66 |
+| Tangerang Selatan (Residential) | 116.57 | 222.11 | 71.28 |
+| Bandung (Green Belt) | 105.36 | 221.71 | 60.33 |
+| Jakarta Timur (Industrial) | 95.06 | 175.69 | 52.21 |
+| Jakarta Pusat (Traffic Corridor) | 95.03 | 175.69 | 52.19 |
+| Surabaya (Commercial) | 94.54 | 280.28 | 51.97 |
 
 ## 2. Distribusi Kategori Kualitas Udara (KLHK)
 
 | Kategori | Jumlah Jam Observasi |
 |---|---:|
-| Sedang | 2015 |
-| Tidak Sehat | 1724 |
-| Baik | 83 |
+| Sedang | 2019 |
+| Tidak Sehat | 1728 |
+| Baik | 75 |
 | Sangat Tidak Sehat | 72 |
 
 ## 3. Temuan Utama
-- Zona dengan rata-rata ISPU tertinggi adalah **Bekasi (Industrial)** dengan rata-rata ISPU **117.6** dan puncak **275.62**.
+- Zona dengan rata-rata ISPU tertinggi adalah **Bekasi (Industrial)** dengan rata-rata ISPU **117.76** dan puncak **275.62**.
